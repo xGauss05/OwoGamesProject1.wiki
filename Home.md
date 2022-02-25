@@ -9,7 +9,9 @@ Poner logo grupo
 
 ## Game description
 
-Guerrilla War followed the adventures of two unnamed rebel commandos (Che Guevara and Fidel Castro in the Japanese version) as they raid an unnamed Caribbean Island in order to free it from the rule of an unnamed tyrannical dictator. Along the way the players vanquish hordes of enemy soldiers while attempting to rescue hostages (with large score reductions for any hostages killed in the crossfire), collecting weapons from troopers and operating tanks.
+Guerrilla War is a shoot'em up videogame released previously for the NES console, but this version is from the arcade one. The videogame tells us the story about the adventures of two rebel commandos (in the Japanese version, they are Che Guevara and Fidel Castro) as they attack an unknown Caribbean Island in order to free it from an unknown tyrannical dictator. 
+
+The gameplay is about eliminating lots of hordes of enemy soldiers until you reach the part of the level where a boss-fight appears. With all of this you have to traverse the level while rescuing hostages and collecting weapons from the enemy ranks and operating tanks to help you break through the obstacles.
 
 ![guerrilla-war-screenshot-1](https://user-images.githubusercontent.com/57706173/155705177-47abdd54-c465-4377-8e2a-f1937f8265c5.png)
 
@@ -52,5 +54,8 @@ _Ariadna Sevcik's Github and role_
 | Source     | Link |
 | :----: | ----------- |
 | Arcade Italia | http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=gwar|
+| Arcade Museum |https://www.arcade-museum.com/game_detail.php?game_id=8023|
+| Moby Games | https://www.mobygames.com/game/arcade/guerrilla-war |
 | The Almighty Guru      | http://www.thealmightyguru.com/Wiki/index.php?title=Guerrilla_War       |
+| TV Tropes     | https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/GuerrillaWar     |
 
