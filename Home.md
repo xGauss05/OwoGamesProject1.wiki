@@ -43,7 +43,7 @@ _Ariadna Sevcik's Github and role_
 ## Index
 
 + [General Analysis](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis)
-+ [Design]()
++ [Design](https://github.com/xGauss05/OwoGamesProject1/wiki/Design)
 + [User Interface (UI)]()
 + [Audio]()
 + [Art]()
