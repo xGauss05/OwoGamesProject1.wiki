@@ -50,7 +50,7 @@ _Ariadna Sevcik's Github and role_
 
 ## References
 | Source     | Link |
-| ----------- | ----------- |
-| The Almighty Guru      | http://www.thealmightyguru.com/Wiki/index.php?title=Guerrilla_War       |
+| :----: | ----------- |
 | Arcade Italia | http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=gwar|
+| The Almighty Guru      | http://www.thealmightyguru.com/Wiki/index.php?title=Guerrilla_War       |
 
