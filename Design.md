@@ -1,10 +1,17 @@
-## Analysis of the first level
+# Narrative Structure
+
+An unnamed rebel leader is working to free the country from the cruel domination of the king, when he secretly land on the shore of the island that is the country, he finds the king’s military waiting to attack. After this attack, he goes on to attack the fortress, destroy the coal mine, overthrow the capitol and capture the palace, all while shooting the king’s men and saving hostages, after getting to the king and defeating him, the king escapes in a boat. With the country liberated from the king’s domination, the rebel leader is promoted to general as recognition. In the original version in Japanese, the game is set in Cuba during the revolution, the rebel leaders are Che Guevara and Fidel Castro (player 2) and the king is the dictator Fulgencio Batista.
+
+<img src="https://user-images.githubusercontent.com/57706173/156798940-fe90e1f9-b200-4efe-988b-8adde600af13.jpg" width="500" height="300">
+
+# Analysis of the first level
 The first level of Guerrilla War is called 'Farm', where as the name says, it is located in a farming location.
 On this level this will count as the tutorial level because in terms of difficulty it is the one that shows you every game mechanic of the videogame.
 Basically, this level is just a straight line until the end where you fight a boss level.
 By analyzing the first level of Guerrilla War, we can find:
 
-- Green soldiers, which are the common enemies from the videogame, will shoot the player if nearby. There are 3 types of green soldiers. The ones that shoot a pattern of 3 bullets in a line, the ones that shoot a pattern of 3 bullets in a cone, the ones that throw grenades, the ones who use a mortar to attack the player and the one who puts barricades to defend themselves.
+- Green soldiers, which are the common enemies from the videogame, will shoot th
+e player if nearby. There are 3 types of green soldiers. The ones that shoot a pattern of 3 bullets in a line, the ones that shoot a pattern of 3 bullets in a cone, the ones that throw grenades, the ones who use a mortar to attack the player and the one who puts barricades to defend themselves.
 
 - Red soldiers whenever they're killed, they drop a firearm that if the player manages to get it, he will obtain a weapon power-up that drastically increases the player's firepower. Has limited ammunition (50 shots).
 
@@ -19,3 +26,13 @@ By analyzing the first level of Guerrilla War, we can find:
 - By the end of the map, there is a boss that has 2 phases. The first phase is a soldier wearing a leather jacket that will continuously move side to side and stop for a while. Meanwhile, 4 green soldiers will follow its pattern and also block any incoming bullets from the player. Whenever they stop moving, green soldiers will shoot at the player. If a green soldier is defeated, another one will appear to replace him. After the 1st phase is done, the boss will escape and a helicopter appears on screen, which starts the 2nd phase of the boss fight. Its shooting pattern is by shooting 3 missiles in a cone that explode after a few seconds.
 
 When the boss of the level is defeated, the level concludes and the 2nd level will start.
+
+![146px-Guerrilla_War_-_ARC_-_Map_-_1_-_Farm](https://user-images.githubusercontent.com/57706173/156799216-31074c87-baa5-4722-8409-5add2aee5962.png)
+
+# Controls
+
+The original arcade version of the game worked with a directional, rotary joystick. Your character moved with the 8 directions of the joystick, and rotated with the rotary joystick. The machine also had two buttons, a yellow button to fire the gun you are holding and a black button to fire granades and getting in and out of the tank. On the NES version, due to limitations of the controller, the movement goes with the direction of the character. 
+
+<img src="https://user-images.githubusercontent.com/57706173/156799552-1c83a67a-c692-46b4-8d0f-00dc1f9a8a4e.jpg" width="500" height="300">
+
+
