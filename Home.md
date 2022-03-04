@@ -1,6 +1,6 @@
-# OwO Games Project nº 1: Guerilla War
+# OwO Games Project nº 1: Guerrilla War
+![OwoGamesLogo](https://user-images.githubusercontent.com/57706173/156849399-cbb16ce0-8e75-4923-b6d9-a74e182000b4.png)
 
-Poner logo grupo 
 ## Team Photo:
 <img src="https://user-images.githubusercontent.com/57706173/156781956-14cebd4a-57de-45af-838e-e8a65c78b6b5.jpeg" width="500" height="375">
 
