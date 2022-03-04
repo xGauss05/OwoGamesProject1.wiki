@@ -1,6 +1,8 @@
 # OwO Games Project nº 1: Guerilla War
 
 Poner logo grupo 
+## Team Photo:
+<img src="https://user-images.githubusercontent.com/57706173/156781956-14cebd4a-57de-45af-838e-e8a65c78b6b5.jpeg" width="750" height="500">
 
 ## Game Title: Guerrilla War
 
