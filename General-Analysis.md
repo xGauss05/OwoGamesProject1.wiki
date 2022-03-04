@@ -1,3 +1,21 @@
+# Genre:
+
+**[Guerrilla War](https://en.wikipedia.org/wiki/Guerrilla_War_(video_game))** is a *run and gun* 2D side-scrolling in a diagonal-down perspective game where the main objective is to reach the final level while shooting many obstacles in the way. This type of genre requires quick reflexes in order to dodge certain enemy hazards and adaptation to the enemy behavior while shooting them back.
+
+This genre was inspired by the video game [Spacewar!](https://en.wikipedia.org/wiki/Spacewar!), one of the firsts shoot 'em up, but the earliest [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) was frequently quoted as the "first" or the "original" from this genre.
+
+<img src="https://user-images.githubusercontent.com/57706173/156795236-2d45568c-f79d-455e-9c17-20bae43dbc14.png" width="400" height="650">
+
+# Similar games:
+
+* **[Ikari Warriors II: Victory Road](https://en.wikipedia.org/wiki/Victory_Road_(video_game))** is one of the games of the genre *run and gun* and pretty similar to Guerrilla War due to the fact that its ambiented in the war. The player can use grenades and different other weapons. The objective is to defeat the enemy aliens using grenades and other weapons. The story directly picks up at the ending of Ikari Warriors. Congratulated by General Kawasaki for rescuing him, Paul and Vince return home to their native country in a plane arranged by the general. A mysterious storm appears and they are hurtled thousands of years into the future. They are met by an alien creature who says that the villain Zang Zip has taken over the land.
+
+![137890](https://user-images.githubusercontent.com/57706173/156796699-85d52963-5062-4796-b8f4-bb299815cc51.png)
+
+* **[Iron Tank: The Invasion of Normandy](https://en.wikipedia.org/wiki/Iron_Tank)** is a variation of the then well-established Ikari Warriors design, but added a cohesive world that could be explored in a non-linear fashion. An in-game map would allow the player to plot their course to objectives, while marking locations of supply dumps to replenish ammo, fuel, and repair. Unlike the other Ikari games of the time, resource management and tactics were just as important as twitch skills to survive.
+
+![iron-tank](https://user-images.githubusercontent.com/57706173/156797761-13f5117a-7cca-482c-8702-7eafba1ee25c.jpg)
+
 # Technical profile:
 
 Guerrilla War worked in an arcade machine that worked with the SNK Psycho Soldier Hardware, the arcade circuits installed on SNK’s arcade cabinets for action games from 1986 to 1988. This circuit had two Z80 processors, with a 4 MHz frequency. The audio worked with a third Z80 of 4 MHZ and two sound chips, a YM3812 and a Y8950, both at 4 MHz. 
