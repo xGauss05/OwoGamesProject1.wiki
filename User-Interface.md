@@ -1,4 +1,6 @@
-# Game Workflow
+# Page content
+* [Game workflow](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface#game-workflow)
+# Game workflow
 | Title   |      Screenshot      |
 |:----------:|:-------------:|
 | Machine Boot Image |  <img src="https://user-images.githubusercontent.com/57706173/156800704-07781920-605f-4e30-9be5-808740261fb3.png" width="200" height="400"> |
