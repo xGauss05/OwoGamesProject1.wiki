@@ -1,4 +1,8 @@
-# Narrative Structure
+# Page content
+* [Narrative structure](https://github.com/xGauss05/OwoGamesProject1/wiki/Design#narrative-structure)
+* [Analysis of the first level](https://github.com/xGauss05/OwoGamesProject1/wiki/Design#analysis-of-the-first-level)
+* [Controls](https://github.com/xGauss05/OwoGamesProject1/wiki/Design#controls)
+# Narrative structure
 
 An unnamed rebel leader is working to free the country from the cruel domination of the king, when he secretly land on the shore of the island that is the country, he finds the king’s military waiting to attack. After this attack, he goes on to attack the fortress, destroy the coal mine, overthrow the capitol and capture the palace, all while shooting the king’s men and saving hostages, after getting to the king and defeating him, the king escapes in a boat. With the country liberated from the king’s domination, the rebel leader is promoted to general as recognition. In the original version in Japanese, the game is set in Cuba during the revolution, the rebel leaders are Che Guevara and Fidel Castro (player 2) and the king is the dictator Fulgencio Batista.
 
