@@ -1,3 +1,9 @@
+# Page Content
+* [Genre](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis#genre)
+* [Similar games](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis#similar-games)
+* [Technical profile](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis#technical-profile)
+* [History of the game](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis#history-of-the-game)
+
 # Genre:
 
 **[Guerrilla War](https://en.wikipedia.org/wiki/Guerrilla_War_(video_game))** is a *run and gun* 2D side-scrolling in a diagonal-down perspective game where the main objective is to reach the final level while shooting many obstacles in the way. This type of genre requires quick reflexes in order to dodge certain enemy hazards and adaptation to the enemy behavior while shooting them back.
