@@ -2,7 +2,7 @@
 
 Poner logo grupo 
 ## Team Photo:
-<img src="https://user-images.githubusercontent.com/57706173/156781956-14cebd4a-57de-45af-838e-e8a65c78b6b5.jpeg" width="1000" height="750">
+<img src="https://user-images.githubusercontent.com/57706173/156781956-14cebd4a-57de-45af-838e-e8a65c78b6b5.jpeg" width="500" height="375">
 
 ## Game Title: Guerrilla War
 
