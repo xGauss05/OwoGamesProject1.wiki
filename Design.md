@@ -12,7 +12,7 @@ An unnamed rebel leader is working to free the country from the cruel domination
 
 # Gameplay
 ### Player
-The player's basic interaction with the level is pretty simple, with the main gameply interest being trying to stay alive to keep using the different powerups.
+The player's basic interaction with the level is pretty simple, with the main gameplay interest being trying to stay alive to keep using the different powerups.
 
 Its movement consists in an 8 axis movement as well as an 8 axis rotation, allowing the player to aim. The player is also equipped with a little submachine gun with virtually unlimited ammo, and fifty grenades per life.
 
