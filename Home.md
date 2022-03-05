@@ -1,13 +1,14 @@
 # OwO Games Project nº 1: Guerrilla War
-![OwoGamesLogo](https://user-images.githubusercontent.com/57706173/156849399-cbb16ce0-8e75-4923-b6d9-a74e182000b4.png)
+
+<img src="https://user-images.githubusercontent.com/57706173/156849399-cbb16ce0-8e75-4923-b6d9-a74e182000b4.png" width="600" height="400">
 
 ## Team Photo:
-<img src="https://user-images.githubusercontent.com/57706173/156781956-14cebd4a-57de-45af-838e-e8a65c78b6b5.jpeg" width="500" height="375">
+
+<img src="https://user-images.githubusercontent.com/57706173/156781956-14cebd4a-57de-45af-838e-e8a65c78b6b5.jpeg" width="600" height="400">
 
 ## Game Title: Guerrilla War
 
 ![channels4_profile](https://user-images.githubusercontent.com/57706173/155706887-e6121473-e1ac-4a2f-a602-30ab4cdf49a2.jpg)
-
 
 ## Game description
 
