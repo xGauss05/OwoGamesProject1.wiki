@@ -22,9 +22,15 @@ When dying, your character will respawn being invulnerable for five seconds. An 
 
 ### Powerups
 There are three types of powerups in the first level.
-- Heavy rifle
-- Flamethrower
-- Tank
+
+* Heavy rifle
+  - The heavy rifle is the most common powerup always being dropped by the red soldiers. It shoots large bullets which can go through enemies, killing more than one at once and which are also capable of destroying barricades and other blocking alements as well as tanks
+
+* Flamethrower
+  - The flamethrower is a powerup only dropped by specific red soldiers scripted to do so. It is an upgraded version of the heavy rifle, having a larger effect area and setting enemies on fire, but sharing the same principles.
+
+* Tank
+  - You can find tanks scattered across the different levels with an "IN" text on them prompting you to get in. While inside of the tank, you can shoot different projectiles depending on the current weapon you have equipped. When having any of the two powerups equipped you will shoot any of the projectiles you would shoot normally, but in case of having none, you will shoot a projectile which explodes on impact. The main feature of the tank though, is that it gives you invulnerability to normal shots, only being destroyed if a grenade or bigger projectile hits you, or if you run out of fuel, whith a little fuel bar appearing the moment you enter the tank.
 
 # Analysis of the first level
 The first level of Guerrilla War is called 'Farm', where as the name says, it is located in a farming location.
@@ -32,8 +38,7 @@ On this level this will count as the tutorial level because in terms of difficul
 Basically, this level is just a straight line until the end where you fight a boss level.
 By analyzing the first level of Guerrilla War, we can find:
 
-- Green soldiers, which are the common enemies from the videogame, will shoot th
-e player if nearby. There are 3 types of green soldiers. The ones that shoot a pattern of 3 bullets in a line, the ones that shoot a pattern of 3 bullets in a cone, the ones that throw grenades, the ones who use a mortar to attack the player and the one who puts barricades to defend themselves.
+- Green soldiers, which are the common enemies from the videogame, will shoot the player if nearby. There are 3 types of green soldiers. The ones that shoot a pattern of 3 bullets in a line, the ones that shoot a pattern of 3 bullets in a cone, the ones that throw grenades, the ones who use a mortar to attack the player and the one who puts barricades to defend themselves.
 
 - Red soldiers whenever they're killed, they drop a firearm that if the player manages to get it, he will obtain a weapon power-up that drastically increases the player's firepower. Has limited ammunition (50 shots).
 
