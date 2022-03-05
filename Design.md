@@ -11,7 +11,20 @@ An unnamed rebel leader is working to free the country from the cruel domination
 <img src="https://user-images.githubusercontent.com/57706173/156798940-fe90e1f9-b200-4efe-988b-8adde600af13.jpg" width="500" height="300">
 
 # Gameplay
-*to do*
+### Player
+The player's basic interaction with the level is pretty simple, with the main gameply interest being trying to stay alive to keep using the different powerups.
+
+Its movement consists in an 8 axis movement as well as an 8 axis rotation, allowing the player to aim. The player is also equipped with a little submachine gun with virtually unlimited ammo, and fifty grenades per life.
+
+The game, being run on an arcade machine, needed of the insertion of coins to be played, so the player's lifes were based on a token system as well. Basically, if a bullet or any other "agressive element" hit you, you died and lost a life, with a token giving you as much as 3 lifes. Lifes were stackable, so you cound keep inserting tokens until you stack up a maximum of 13 lifes at a time.
+
+When dying, your character will respawn being invulnerable for five seconds. An interesting note is that when respawning, the character will come from the bottom of the screen and advance until the point on the screen (vertically) where it has died. While advancing, any input given by the user will be ignored, again, until the character reaches the point where it has died.
+
+### Powerups
+There are three types of powerups in the first level.
+- Heavy rifle
+- Flamethrower
+- Tank
 
 # Analysis of the first level
 The first level of Guerrilla War is called 'Farm', where as the name says, it is located in a farming location.
