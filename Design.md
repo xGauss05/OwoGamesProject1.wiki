@@ -32,6 +32,10 @@ There are three types of powerups in the first level.
 * Tank
   - You can find tanks scattered across the different levels with an "IN" text on them prompting you to get in. While inside of the tank, you can shoot different projectiles depending on the current weapon you have equipped. When having any of the two powerups equipped you will shoot any of the projectiles you would shoot normally, but in case of having none, you will shoot a projectile which explodes on impact. The main feature of the tank though, is that it gives you invulnerability to normal shots, only being destroyed if a grenade or bigger projectile hits you, or if you run out of fuel, whith a little fuel bar appearing the moment you enter the tank. This bar consists of 20 "fuel points" which, in total, last 40 seconds. You have ways of fueling the tank up or reloading its ammo though, picking up a weapon powerup will refill all of your fuel and will give you 50 powerup bullets and 50 normal projectiles when the powerup ones run out. You can also rescue hostages, which will fill your current's weapon ammo as well, but will only refill three fuel points on the bar.
 
+All of the powerups have an inital and maximum ammo of 50 and are lost upon death.
+
+### Enemies
+
 # Analysis of the first level
 The first level of Guerrilla War is called 'Farm', where as the name says, it is located in a farming location.
 On this level this will count as the tutorial level because in terms of difficulty it is the one that shows you every game mechanic of the videogame.
