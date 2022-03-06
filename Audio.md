@@ -1,6 +1,6 @@
 # Page content
 
-* [Background music](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#background-music)
+* [Background music](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#background-music)
 
 * [SFX: List of effects in Area 1](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#sfx-list-of-effects-in-area-1)
 
