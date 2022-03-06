@@ -2,15 +2,15 @@
 
 * [Background music](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#background-music)
 
-* [SFX: List of effects](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#sfx-list-of-effects)
+* [SFX: List of effects](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#sfx-list-of-effects)
 
-   - [Player](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#player)
-   - [Player tank](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#player-tank)
-   - [Hostage](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#hostage)
-   - [Enemy soldier](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#enemy-soldiers)
-   - [Pick-up sounds](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#pick-up-sounds)
-   - [Explosions](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#explosions)
-   - [Miscellaneous](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#miscellaneous)
+   - [Player](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#player)
+   - [Player tank](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#player-tank)
+   - [Hostage](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#hostage)
+   - [Enemy soldier](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#enemy-soldiers)
+   - [Pick-up sounds](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#pick-up-sounds)
+   - [Explosions](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#explosions)
+   - [Miscellaneous](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#miscellaneous)
 
 # Background music
 Click **[here](https://github.com/xGauss05/OwoGamesProject1/tree/master/sounds/bgm)** to see the entire bgm folder.
