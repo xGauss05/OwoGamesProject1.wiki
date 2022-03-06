@@ -52,14 +52,3 @@ _Ariadna Sevcik's Github and role_
 + [User Interface (UI)](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface)
 + [Audio](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio)
 + [Art](https://github.com/xGauss05/OwoGamesProject1/wiki/Art)
-
-## References
-| Source     | Link |
-| :----: | ----------- |
-| Arcade Italia | http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=gwar|
-| Arcade Museum |https://www.arcade-museum.com/game_detail.php?game_id=8023|
-| Moby Games | https://www.mobygames.com/game/arcade/guerrilla-war |
-| SNK Wiki (Fandom) | https://snk.fandom.com/wiki/Guerrilla_War |
-| The Almighty Guru      | http://www.thealmightyguru.com/Wiki/index.php?title=Guerrilla_War       |
-| TV Tropes     | https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/GuerrillaWar     |
-
