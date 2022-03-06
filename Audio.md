@@ -1,6 +1,16 @@
 # Page content
+
 * [Background music](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#background-music)
+
 * [SFX: List of effects](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#sfx-list-of-effects)
+
+   - [Player](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#player)
+   - [Player tank](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#player-tank)
+   - [Hostage](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#hostage)
+   - [Enemy soldier](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#enemy-soldiers)
+   - [Pick-up sounds](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#pick-up-sounds)
+   - [Explosions](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#explosions)
+   - [Miscellaneous](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#miscellaneous)
 
 # Background music
 Click **[here](https://github.com/xGauss05/OwoGamesProject1/tree/master/sounds/bgm)** to see the entire bgm folder.
@@ -51,3 +61,9 @@ Click **[here](https://github.com/xGauss05/OwoGamesProject1/tree/master/sounds/b
 * [Truck approaches](https://github.com/xGauss05/OwoGamesProject1/blob/master/sounds/gwar-145.wav)
 * [1st phase boss' laugh](https://github.com/xGauss05/OwoGamesProject1/blob/master/sounds/gwar-193.wav)
 * [2nd phase helicopter sound](https://github.com/xGauss05/OwoGamesProject1/blob/master/sounds/gwar-129.wav)
+
+
+***
+Go [up](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#page-content).
+
+Go [home](https://github.com/xGauss05/OwoGamesProject1/wiki).
