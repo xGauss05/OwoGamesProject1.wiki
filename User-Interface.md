@@ -31,7 +31,7 @@ After the historical message, a gameplay will appear after. Whenever the player 
 ## High-Score ranking
 Whenever a button is pressed during the Demonstration gameplay or the Another historical message, the screen will show up.
 
-![high_score_ranking](https://user-images.githubusercontent.com/57706173/156930764-fe73bcf4-7131-463f-baf9-9a04a8526856.png)
+<img src="https://user-images.githubusercontent.com/57706173/156930764-fe73bcf4-7131-463f-baf9-9a04a8526856.png" width="200" height="400"> 
 
 ## In game 
 When the player has insert a coin on the machine and pressed the start button (at the title screen), the game UI will appear.
