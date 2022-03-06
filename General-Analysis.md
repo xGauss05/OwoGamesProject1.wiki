@@ -30,3 +30,9 @@ The resolution of the screen is a vertical 224 x 384 (7/12 resolution), with the
 # History of the game
 
 Guerrilla War, known in Japan by the name Guevara, was a videogame produced by SNK in 1987 for arcade machines, and later ported to various home computers. The port to PC, [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) and Apple II was published by Data East, and the port to Amstrad CPC and ZX Spectrum was published by Imagine Software. The port to NES was published by SNK itself. For the SNK 40th Anniversary Collection both, the Arcade version and the Home and Console version were released on Nintendo Switch, PlayStation 4, Xbox One and Steam. 
+
+***
+
+Click [here](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis/_edit#page-content) to go *Up*.
+
+Click [here](https://github.com/xGauss05/OwoGamesProject1/wiki) to go *Home*.
