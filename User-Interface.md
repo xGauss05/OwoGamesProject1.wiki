@@ -54,9 +54,12 @@ After reaching the end of the level, an advancement of where the player is at is
 - Blue color: here it will display the weapon power-ups. In the screenshot it says the remaining amount of grenades left.
 - Lime color: displays the numbers of lives left.
 - Pink color: shows the number of credits left. If a second player wants to join, it will decrease the number of credits.
-
+***
 ![Captura de pantalla 2022-03-06 165022](https://user-images.githubusercontent.com/57706173/156930689-407b475a-a2b7-43b7-81cc-ef8f10c1802e.png)
 - Red color: displays the remaining fuel of the tank
+***
+![Captura de pantalla 2022-03-06 132610](https://user-images.githubusercontent.com/57706173/156930975-f788850e-d265-4f9a-a967-5b23f2394888.png)
+- Red color: displays the amount of time left you have to decide whether to continue playing or starting over.
 
 # UI navigation map
 
