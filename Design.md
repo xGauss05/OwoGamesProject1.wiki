@@ -36,6 +36,11 @@ All of the powerups have an inital and maximum ammo of 50 and are lost upon deat
 
 ### Enemies
 
+| Name | Description | Image |
+| ---- | ----------- | ----- |
+| Scouts | These are the first enemies you can find. These enemies only come to “spot you” and then leave. They do not shoot and they can’t harm you.              | Image |
+| Paragraph | Text | Image |
+
 # Analysis of the first level
 The first level of Guerrilla War is called 'Farm', where as the name says, it is located in a farming location.
 On this level this will count as the tutorial level because in terms of difficulty it is the one that shows you every game mechanic of the videogame.
