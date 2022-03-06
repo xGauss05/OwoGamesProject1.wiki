@@ -47,8 +47,9 @@ _Ariadna Sevcik's Github and role_
 
 ## Index
 
-+ [General Analysis](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis)
-+ [Design](https://github.com/xGauss05/OwoGamesProject1/wiki/Design)
-+ [User Interface (UI)](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface)
-+ [Audio](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio)
-+ [Art](https://github.com/xGauss05/OwoGamesProject1/wiki/Art)
++ [General Analysis](https://github.com/xGauss05/OwoGamesProject1/wiki/2.-General-Analysis)
++ [Design](https://github.com/xGauss05/OwoGamesProject1/wiki/3.-Design)
++ [User Interface (UI)](https://github.com/xGauss05/OwoGamesProject1/wiki/4.-User-Interface)
++ [Audio](https://github.com/xGauss05/OwoGamesProject1/wiki/5.-Audio)
++ [Art](https://github.com/xGauss05/OwoGamesProject1/wiki/6.-Art)
++ [External links](https://github.com/xGauss05/OwoGamesProject1/wiki/7.-External-links)
