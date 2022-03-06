@@ -99,8 +99,8 @@ In our game, we will use the following controls to make it as comfortable as pos
 | Key | Description |
 | :----: | :-----------: | 
 | <code>W</code> | Up movement | 
-| <code>A</code> | Left movement | 
 | <code>S</code> | Down movement | 
+| <code>A</code> | Left movement | 
 | <code>D</code> | Right movement | 
 | <code>UP</code> | Face up | 
 |<code>DOWN</code> | Face down | 
