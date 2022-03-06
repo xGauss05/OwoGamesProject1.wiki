@@ -1,6 +1,6 @@
 # Page content
 * [Narrative structure](https://github.com/xGauss05/OwoGamesProject1/wiki/Design#narrative-structure)
-* [Gameplay](https://github.com/xGauss05/OwoGamesProject1/wiki/Design/_edit#gameplay)
+* [Gameplay](https://github.com/xGauss05/OwoGamesProject1/wiki/Design#gameplay)
 * [Analysis of the first level](https://github.com/xGauss05/OwoGamesProject1/wiki/Design#analysis-of-the-first-level)
 * [Controls](https://github.com/xGauss05/OwoGamesProject1/wiki/Design#controls)
 # Narrative structure
