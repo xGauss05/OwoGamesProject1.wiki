@@ -88,6 +88,23 @@ The original arcade version of the game worked with a directional, rotary joysti
 
 <img src="https://user-images.githubusercontent.com/57706173/156799552-1c83a67a-c692-46b4-8d0f-00dc1f9a8a4e.jpg" width="500" height="300">
 
+From the above picture, we can see that the controls from Guerrilla War are pretty much straight-forward.
+The black button where it says grenade, basically throws a grenade at the direction where the player is looking.
+The white button where it says fire makes the player able to shoot his weapon at the direction where the player is looking.
+And then, there is the joystick which enables player movement but with an addition: the rotary joystick which enables to rotate the player in all 8 directions.
+
+In our game, we will use the following controls to make it as comfortable as possible:
+| Key | Description |
+| :----: | :-----------: | 
+| W |  | 
+| A |  | 
+| S |  | 
+| D |  | 
+| W |  | 
+| W |  | 
+| W |  | 
+| W |  | 
+| W |  | 
 
 ***
 
