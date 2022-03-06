@@ -2,7 +2,7 @@
 
 * [Background music](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#background-music)
 
-* [SFX: List of effects](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#sfx-list-of-effects)
+* [SFX: List of effects in Area 1](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#sfx-list-of-effects-in-area-1)
 
    - [Player](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#player)
    - [Player tank](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio#player-tank)
