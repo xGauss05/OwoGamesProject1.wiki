@@ -53,3 +53,7 @@ _Ariadna Sevcik's Github and role_
 + [Audio](https://github.com/xGauss05/OwoGamesProject1/wiki/4.-Audio)
 + [Art](https://github.com/xGauss05/OwoGamesProject1/wiki/5.-Art)
 + [External links](https://github.com/xGauss05/OwoGamesProject1/wiki/6.-External-links)
+
+***
+
+Click [here](https://github.com/xGauss05/OwoGamesProject1/wiki/Home#owo-games-project-n%C2%BA-1-guerrilla-war) to go *Up*.
