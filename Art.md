@@ -10,6 +10,6 @@
 
 ***
 
-Go [up](https://github.com/xGauss05/OwoGamesProject1/wiki/Art#sprites).
+Click [here](https://github.com/xGauss05/OwoGamesProject1/wiki/Art#sprites) to go *Up*.
 
-Go [home](https://github.com/xGauss05/OwoGamesProject1/wiki).
+Go [here](https://github.com/xGauss05/OwoGamesProject1/wiki) to go *Home*.
