@@ -67,4 +67,4 @@ Click **[here](https://github.com/xGauss05/OwoGamesProject1/tree/master/sounds/b
 
 Click [here](https://github.com/xGauss05/OwoGamesProject1/wiki/Audio/_edit#page-content) to go *Up*.
 
-Go [here](https://github.com/xGauss05/OwoGamesProject1/wiki) to go *Home*.
+Click [here](https://github.com/xGauss05/OwoGamesProject1/wiki) to go *Home*.
