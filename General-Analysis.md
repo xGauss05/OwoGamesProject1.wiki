@@ -1,4 +1,4 @@
-# Page Content
+# Page content
 * [Genre](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis#genre)
 * [Similar games](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis#similar-games)
 * [Technical profile](https://github.com/xGauss05/OwoGamesProject1/wiki/General-Analysis#technical-profile)
