@@ -96,15 +96,16 @@ And then, there is the joystick which enables player movement but with an additi
 In our game, we will use the following controls to make it as comfortable as possible:
 | Key | Description |
 | :----: | :-----------: | 
-| W |  | 
-| A |  | 
-| S |  | 
-| D |  | 
-| W |  | 
-| W |  | 
-| W |  | 
-| W |  | 
-| W |  | 
+| W | Up movement | 
+| A | Left movement | 
+| S | Down movement | 
+| D | Right movement | 
+| UP | Face up | 
+| DOWN | Face down | 
+| LEFT | Face left | 
+| RIGHT | Face right | 
+| E | Throw grenade | 
+| SPACEBAR | Shoot / Interact |
 
 ***
 
