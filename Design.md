@@ -40,8 +40,19 @@ All of the powerups have an inital and maximum ammo of 50 and are lost upon deat
 | ---- | ----------- | ----- |
 | Scouts | These are the first enemies you can find. These enemies only come to “spot you” and then leave. They do not shoot and they can’t harm you.              | Image |
 | Tacklers | These enemies come from the top of the screen and will push towards the bottom no matter what. They do not shoot or throw grenades.| Image |
-| Name | Description | Image |
-| Name | Description | Image |
+| Barricade Bombers | They stay behind a barricade or in a trench and throw grenades at a regular interval of time.| Image |
+| Red Soldiers | They stay crouched in place shooting bursts of three bullets. No grenades. Drop a heavy rifle when killed.| Image |
+| Riflemen | (Embestida, stay, leave o sorpresa) | Image |
+| Barricade placer | Goes right to left of the screen in a loop placing barricades until killed. | Image |
+| Tank (Enemy) | Green soldiers can get into a tank if this is empty, although rare. When defeated, the soldiers will die and the tank will be free for the player to use again. The most common tanks are the ones scripted to spawn with a soldier already inside, the orange ones. When destroyed, the soldiers will exit the tanks and shoot one burst before leaving. | Image |
+| Bush | Appear from the bushes and shoot towards the player without moving. | Image |
+| Laid Down | Lays on the ground shooting bursts of three bullets in three directions forming a cone (9 total). As it is laid on the ground, you can’t shoot them, the only way of killing them is with a grenade. | Image |
+| Mortar | Sits in one place not moving but launching projectile bombs towards the player. | Image |
+| Airplane + Parachuter | This is the rarest enemy in the first level. There is a small chance that an airplane passes by dropping a parachuter. The parachuter will throw grenades while falling, and will shoot once it gets to the ground. | Image |
+| Truck | In a specific point of the level appears from right to left, stopping to drop enemies and leaves. Does this in a loop until destroyed.
+| Image |
+| Commander (Boss Phase 1)| First phase of the boss. A commander approaches surrounded by four soldiers, two throwing grenades and two shooting. If a soldier is killed it will be replaced by another one coming from the sides of the level. The commander itself can not be killed, but rather you must kill a certain amount of soldiers (31) in order to move to the text phase. | Image |
+| Helicopter (Boss phase 2) | Second phase of the boss. The commander retires and a helicopter appears instead. This helicopter will shoot rounds of one missile in three directions (3 total) in the direction of the player, while moving back and forth and right to left on the screen in order to be harder to hit and chase the player at the same time. The helicopter will also spawn soldiers in groups of two followed by a single one during the fight. In order to defeat the helicopter you must hit it 40 times with the small bullets, although it will change to a “bloody” version of itself once you have hit it 36 times. | Image |
 
 
 # Analysis of the first level
