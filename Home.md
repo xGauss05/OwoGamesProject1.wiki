@@ -27,7 +27,7 @@ _Jonathan Cacay's Github and role_
 
 _Isora Gonzalez's Github and role_
 
-+ todo
++ Art & Design
 + [Isor4](https://github.com/Isor4)
 
 _Víctor Martin's Github and role_
