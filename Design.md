@@ -88,4 +88,8 @@ The original arcade version of the game worked with a directional, rotary joysti
 
 <img src="https://user-images.githubusercontent.com/57706173/156799552-1c83a67a-c692-46b4-8d0f-00dc1f9a8a4e.jpg" width="500" height="300">
 
+***
 
+Go [up](https://github.com/xGauss05/OwoGamesProject1/wiki/Design/_edit#page-content).
+
+Go [home](https://github.com/xGauss05/OwoGamesProject1/wiki).
