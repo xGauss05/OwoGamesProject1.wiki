@@ -22,6 +22,10 @@ This genre was inspired by the video game [Spacewar!](https://en.wikipedia.org/w
 
 ![iron-tank](https://user-images.githubusercontent.com/57706173/156797761-13f5117a-7cca-482c-8702-7eafba1ee25c.jpg)
 
+# Industry positioning
+
+Guerrilla War was part of the golden era of SNK, being a successor of Ikari Warriors, which was a great success, did not gain as much popularity, but still improved a lot of its problems, had an impressive artistic design and kept SNK still relevant until their biggest gits were launched.
+
 # Technical profile
 
 Guerrilla War worked in an arcade machine that worked with the SNK Psycho Soldier Hardware, the arcade circuits installed on SNK’s arcade cabinets for action games from 1986 to 1988. This circuit had two Z80 processors, with a 4 MHz frequency. The audio worked with a third Z80 of 4 MHZ and two sound chips, a YM3812 and a Y8950, both at 4 MHz. 
