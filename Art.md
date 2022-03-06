@@ -8,6 +8,8 @@
 
 ![Guerrilla War Prisoner Spritesheet](https://user-images.githubusercontent.com/57706173/156886450-72acb315-c05d-4a77-9676-421d63347cf2.png)
 
+***
+
 Go [up](https://github.com/xGauss05/OwoGamesProject1/wiki/Art#sprites).
 
 Go [home](https://github.com/xGauss05/OwoGamesProject1/wiki).
