@@ -22,7 +22,7 @@ The gameplay is about eliminating lots of hordes of enemy soldiers until you rea
 
 _Jonathan Cacay's Github and role_
 
-+ todo
++ Code & Management
 + [xGauss05](https://github.com/xGauss05)
 
 _Isora Gonzalez's Github and role_
@@ -32,17 +32,17 @@ _Isora Gonzalez's Github and role_
 
 _Víctor Martin's Github and role_
 
-+ todo
++ Art & Design
 + [VicMarBall](https://github.com/VicMarBall)
 
 _Ethan Martin's Github and role_
 
-+ todo
++ Code & Quality Assurance
 + [Ethanm-0371](https://github.com/Ethanm-0371)
 
 _Ariadna Sevcik's Github and role_
 
-+ todo
++ Art & Design
 + [AriSevcik](https://github.com/AriSevcik)
 
 ## Index
