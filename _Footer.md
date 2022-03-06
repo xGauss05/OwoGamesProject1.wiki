@@ -1,1 +1,1 @@
-We don't own any of the information or images of this wiki. Last Resort and all of the content used for the wiki is the property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
+We don't own any of the information or images of this wiki. Guerrilla War (Guevara) and all of the content used for the wiki is the property of SNK. Every piece of content is used and can be used by anyone for non-commercial projects.
