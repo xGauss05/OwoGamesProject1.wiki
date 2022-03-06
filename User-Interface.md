@@ -1,7 +1,7 @@
 # Page content
 * [Game workflow](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface#game-workflow)
-* [Display analysis](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface/_edit#display-analysis)
-* [UI navigation map](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface/_edit#ui-navigation-map)
+* [Display analysis](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface#display-analysis)
+* [UI navigation map](https://github.com/xGauss05/OwoGamesProject1/wiki/User-Interface#ui-navigation-map)
 
 # Game workflow
 ## Machine Boot Image
