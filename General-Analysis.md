@@ -27,6 +27,7 @@ This genre was inspired by the video game [Spacewar!](https://en.wikipedia.org/w
 Guerrilla War was part of the golden era of SNK, being a successor of Ikari Warriors, which was a great success, did not gain as much popularity, but still improved a lot of its problems, had an impressive artistic design and kept SNK still relevant until their biggest gits were launched.
 
 # Technical profile
+Click [here](https://www.arcade-museum.com/manuals-videogames/G/Guerrilla%20War%20Manual%20different%20version.pdf) to see the manual of the videogame.
 
 Guerrilla War worked in an arcade machine that worked with the SNK Psycho Soldier Hardware, the arcade circuits installed on SNK’s arcade cabinets for action games from 1986 to 1988. This circuit had two Z80 processors, with a 4 MHz frequency. The audio worked with a third Z80 of 4 MHZ and two sound chips, a YM3812 and a Y8950, both at 4 MHz. 
 The resolution of the screen is a vertical 224 x 384 (7/12 resolution), with the capacity to show 1024 colors. The screen works up to 60Hz (60 FPS).
