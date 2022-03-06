@@ -93,6 +93,8 @@ The black button where it says grenade, basically throws a grenade at the direct
 The white button where it says fire makes the player able to shoot his weapon at the direction where the player is looking.
 And then, there is the joystick which enables player movement but with an addition: the rotary joystick which enables to rotate the player in all 8 directions.
 
+![Captura de pantalla 2022-03-06 160542](https://user-images.githubusercontent.com/57706173/156928982-3bfa2cd3-95f2-4041-b68c-8cae723a32c7.png)
+
 In our game, we will use the following controls to make it as comfortable as possible:
 | Key | Description |
 | :----: | :-----------: | 
