@@ -37,6 +37,10 @@ The resolution of the screen is a vertical 224 x 384 (7/12 resolution), with the
 
 <img src="https://user-images.githubusercontent.com/57706173/156928697-63f10628-d35a-44e8-8da7-20d73aa34f07.jpg" width="600" height="400">
 
+Since Guerrilla War worked in an Arcade environment, (also having ports in different platforms), its technical profile is based on a PCB, according to the manual.
+
+![Captura de pantalla 2022-03-06 160657](https://user-images.githubusercontent.com/57706173/156929093-6ab52fe4-3516-49d7-ac0b-283bcb59f416.png)
+
 # History of the game
 
 Guerrilla War, known in Japan by the name Guevara, was a videogame produced by [SNK](https://en.wikipedia.org/wiki/SNK) in 1987 for arcade machines, and later ported to various home computers. The port to PC, *[Commodore 64](https://en.wikipedia.org/wiki/Commodore_64)* and *[Apple II](https://en.wikipedia.org/wiki/Apple_II)* was published by [Data East](https://en.wikipedia.org/wiki/Data_East), and the port to *[Amstrad CPC](https://en.wikipedia.org/wiki/Amstrad_CPC)* and *[ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum)* was published by Imagine Software. The port to *NES* was published by *SNK* itself. For the *SNK 40th Anniversary Collection* both, the Arcade version and the Home and Console version were released on *[Nintendo Switch](https://en.wikipedia.org/wiki/Nintendo_Switch)*, *[PlayStation 4](https://en.wikipedia.org/wiki/PlayStation_4)*, *[Xbox One](https://en.wikipedia.org/wiki/Xbox_One)* and *[Steam](https://en.wikipedia.org/wiki/Steam_(service))*. 
