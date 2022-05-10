@@ -25,11 +25,6 @@ _Jonathan Cacay's Github and role_
 + Code & Management
 + [xGauss05](https://github.com/xGauss05)
 
-_Isora Gonzalez's Github and role_
-
-+ Art & Design
-+ [Isor4](https://github.com/Isor4)
-
 _Víctor Martin's Github and role_
 
 + Art & Design
